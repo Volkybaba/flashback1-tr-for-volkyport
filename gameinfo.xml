@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./Flashback 1 Türkçe.sh</path>
+    <name>Flashback 1 Türkçe</name>
+    <desc>Flashback (1992) — Türkçe sürüm. REminiscence motoruyla Türkçe oynayın. Orijinal oyun verisi gerekli (kendi Flashback verinizi ekleyin). Kontroller: A ateş, B silah, X kullan/onayla, Y envanter, Start menü, Select boş.</desc>
+    <image>./reminiscence-tr/screenshot.png</image>
+    <releasedate>19930101T000000</releasedate>
+    <developer>Delphine Software</developer>
+    <publisher>Volkyport</publisher>
+    <genre>Action-Adventure</genre>
+    <players>1</players>
+  </game>
+</gameList>

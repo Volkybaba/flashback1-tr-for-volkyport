@@ -1,0 +1,34 @@
+{
+    "attr": {
+        "arch": [
+            "aarch64"
+        ],
+        "availability": "free",
+        "desc": "Flashback (1992) — Turkish version via the REminiscence engine. Menus, cutscenes, dialogues and level names in Turkish (ASCII). You need your own original Flashback game data — copy it into reminiscence-tr/gamedata. Controls: A fire, B gun, X use/confirm, Y inventory, Start menu, Select empty.",
+        "desc_md": null,
+        "exp": false,
+        "genres": [
+            "action",
+            "adventure"
+        ],
+        "image": null,
+        "inst": "Install from Volkyport, then copy your own original Flashback (PC/DOS) game data files into ports/reminiscence-tr/gamedata. Turkish version. Controls: D-pad/arrows move, A fire, B draw/holster gun, X use/confirm, Y inventory, Start menu, Select empty.",
+        "inst_md": null,
+        "min_glibc": "2.34",
+        "porter": [
+            "Volkan"
+        ],
+        "reqs": [],
+        "rtr": false,
+        "runtime": [],
+        "store": [],
+        "title": "Flashback 1 Türkçe"
+    },
+    "items": [
+        "Flashback 1 Türkçe.sh",
+        "reminiscence-tr"
+    ],
+    "items_opt": [],
+    "name": "flashback1tr.zip",
+    "version": 4
+}
