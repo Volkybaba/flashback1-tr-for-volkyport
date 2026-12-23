@@ -243,3 +243,111 @@ Inventário: abra com Y, selecione um item com o direcional, feche com Y (o item
 - Motor: **REminiscence** — Gregory Montoir / chermenin
 - Port e compilação ARM64: **Volkan and Amiga**
 - Porter: **Volkan**
+
+---
+
+## 中文
+
+Flashback (1992) — 使用 REminiscence 引擎以土耳其语游玩。
+
+### 安装
+
+1. 从 Volkyport 安装 **Flashback 1 Türkçe**。
+2. 将你自己的原版 Flashback 游戏数据复制到 `ports/reminiscence-tr/gamedata/`（此软件包中**不包含** — 那是付费游戏的数据）。PC/DOS 版数据文件（Steam/GOG：`Flashback_Data/StreamingAssets/data` 内）即可；翻译文件（TRCINE.TXT/.BIN、level*.tbt）已在文件夹中 — 将原版数据放在它们旁边。
+3. 从 Volkyport / EmulationStation 启动 **Flashback 1 Türkçe**。
+
+### 操作
+
+- D-pad / 左摇杆：移动
+- A：射击（游戏中）/ 菜单中确认
+- B：拔枪/收枪
+- X：使用 / 确认
+- Y：物品栏
+- Start：菜单（继续 / 退出 / 读取 / 保存）
+- Select：未使用
+
+物品栏：用 Y 打开，用 D-pad 选择物品，用 Y 关闭（该物品成为当前物品），然后在游戏中在目标旁用 X 使用。
+
+### 要求与说明
+
+- 原版 Flashback 1 游戏数据（PC/DOS）— 此软件包中**不包含**；将你自己的数据添加到 `reminiscence-tr/gamedata/`。
+- v7 中，A 在菜单中也可确认（暂停菜单和其他菜单中用 D-pad 选择，用 A 或 X 确认）；游戏中 A 仍为射击。Select 已禁用，只有 Start 打开菜单。
+
+### 制作名单
+
+- 原版游戏：**Delphine Software** (1992) — Paul Cuisset
+- 引擎：**REminiscence** — Gregory Montoir / chermenin
+- Port and ARM64 build: **Volkan and Amiga**
+- Porter: **Volkan**
+
+---
+
+## 日本語
+
+Flashback (1992) — REminiscence エンジンでトルコ語で遊べます。
+
+### インストール
+
+1. Volkyport から **Flashback 1 Türkçe** をインストールします。
+2. 自分のオリジナル Flashback ゲームデータを `ports/reminiscence-tr/gamedata/` にコピーします（このパッケージには**含まれていません** — 有料ゲームのデータです）。PC/DOS 版のデータファイル（Steam/GOG：`Flashback_Data/StreamingAssets/data` 内）で十分です。翻訳ファイル（TRCINE.TXT/.BIN、level*.tbt）はすでにフォルダーにあるので、オリジナルデータをその隣に追加してください。
+3. Volkyport / EmulationStation から **Flashback 1 Türkçe** を起動します。
+
+### 操作
+
+- D-pad / 左スティック：移動
+- A：射撃（ゲーム中）/ メニューで決定
+- B：銃を構える/しまう
+- X：使う / 決定
+- Y：インベントリ
+- Start：メニュー（再開 / 終了 / ロード / セーブ）
+- Select：未使用
+
+インベントリ：Y で開き、D-pad でアイテムを選び、Y で閉じ（そのアイテムが現在のアイテムになります）、ゲーム中で対象のそばで X で使います。
+
+### 要件と注意
+
+- オリジナル Flashback 1 ゲームデータ（PC/DOS）— このパッケージには**含まれていません**。自分のデータを `reminiscence-tr/gamedata/` に追加してください。
+- v7 では A がメニューでも決定できます（ポーズメニューや他のメニューで D-pad で選び、A または X で決定）。ゲーム中は A は射撃のままです。Select は無効で、メニューを開くのは Start のみです。
+
+### クレジット
+
+- オリジナルゲーム：**Delphine Software** (1992) — Paul Cuisset
+- エンジン：**REminiscence** — Gregory Montoir / chermenin
+- Port and ARM64 build: **Volkan and Amiga**
+- Porter: **Volkan**
+
+---
+
+## 한국어
+
+Flashback (1992) — REminiscence 엔진으로 터키어로 플레이하세요.
+
+### 설치
+
+1. Volkyport에서 **Flashback 1 Türkçe**를 설치합니다.
+2. 본인의 원본 Flashback 게임 데이터를 `ports/reminiscence-tr/gamedata/`에 복사합니다 (이 패키지에는 **포함되어 있지 않습니다** — 유료 게임의 데이터입니다). PC/DOS 버전 데이터 파일(Steam/GOG: `Flashback_Data/StreamingAssets/data` 안)이면 충분합니다. 번역 파일(TRCINE.TXT/.BIN, level*.tbt)은 이미 폴더에 있으니 원본 데이터를 그 옆에 추가하세요.
+3. Volkyport / EmulationStation에서 **Flashback 1 Türkçe**를 실행합니다.
+
+### 조작
+
+- D-pad / 왼쪽 스틱: 이동
+- A: 발사 (게임 중) / 메뉴에서 확인
+- B: 총 꺼내기/넣기
+- X: 사용 / 확인
+- Y: 인벤토리
+- Start: 메뉴 (계속 / 종료 / 불러오기 / 저장)
+- Select: 미사용
+
+인벤토리: Y로 열고, D-pad로 아이템을 선택하고, Y로 닫으면(그 아이템이 현재 아이템이 됩니다) 게임에서 대상 옆에서 X로 사용합니다.
+
+### 요구 사항 및 참고
+
+- 원본 Flashback 1 게임 데이터(PC/DOS) — 이 패키지에는 **포함되어 있지 않습니다**. 본인의 데이터를 `reminiscence-tr/gamedata/`에 추가하세요.
+- v7에서는 A가 메뉴에서도 확인합니다 (일시정지 메뉴와 다른 메뉴에서 D-pad로 선택하고 A 또는 X로 확인). 게임 중 A는 여전히 발사입니다. Select는 비활성화되어 있으며 Start만 메뉴를 엽니다.
+
+### 크레딧
+
+- 원본 게임: **Delphine Software** (1992) — Paul Cuisset
+- 엔진: **REminiscence** — Gregory Montoir / chermenin
+- Port and ARM64 build: **Volkan and Amiga**
+- Porter: **Volkan**
